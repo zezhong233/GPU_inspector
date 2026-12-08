@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GPU monitor",
+    "description": "Monitor NVIDIA GPUs and inspect per-user memory, SM utilization, and processes on the current Harness server."
+  }
+}

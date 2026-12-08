@@ -1,0 +1,3 @@
+- insert:
+    - id: gpu-monitor
+      name: '@local/dsh-gpu-monitor'

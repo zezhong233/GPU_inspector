@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GPU 监控",
+    "description": "监控当前服务器的 NVIDIA GPU，并在详情页查看各用户的显存、SM 利用率与进程。"
+  }
+}
